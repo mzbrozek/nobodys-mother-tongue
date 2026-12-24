@@ -2,9 +2,9 @@
 
 A valley is filling with water, and nobody is going to teach you the language.
 
-**Play in the browser: [English](https://mzbrozek.github.io/nobodys-mother-tongue/) · [Deutsch](https://mzbrozek.github.io/nobodys-mother-tongue/de/)**
+**Play in the browser: [English](https://mzbrozek.github.io/nobodys-mother-tongue/) · [Deutsch](https://mzbrozek.github.io/nobodys-mother-tongue/de/) · [Français](https://mzbrozek.github.io/nobodys-mother-tongue/fr/)**
 
-**Or read it as a book: [English PDF](Nobodys-Mother-Tongue.pdf) · [Deutsches PDF](de/Niemandes-Muttersprache.pdf)**
+**Or read it as a book: [English PDF](Nobodys-Mother-Tongue.pdf) · [Deutsches PDF](de/Niemandes-Muttersprache.pdf) · [PDF français](fr/La-Langue-maternelle-de-personne.pdf)**
 
 [![The first puzzle: eight carved milestones and what they say](screenshot.png)](https://mzbrozek.github.io/nobodys-mother-tongue/)
 
@@ -22,6 +22,6 @@ The story, the puzzles, the drawings and the code were made with Claude, an AI b
 Or an answer that should have counted? Please [open an issue](https://github.com/mzbrozek/nobodys-mother-tongue/issues) and name the puzzle.
 
 ## What is here
-Each browser version is one file with everything in it: `index.html` and `de/index.html`. Download one and it works without a connection. The PDFs are made for tablets, with links between the puzzles, hints and solutions.
+Each browser version is one file with everything in it: `index.html`, `de/index.html` and `fr/index.html`. Download one and it works without a connection. The PDFs are made for tablets, with links between the puzzles, hints and solutions.
 
 The text is set in modified, renamed copies of Gentium Book Plus and Courier Prime, both under the SIL Open Font License. See `licences/`.
